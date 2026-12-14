@@ -1,0 +1,95 @@
+[
+  {
+    "id": "niagara-on-the-lake",
+    "title": "A slower kind of getaway",
+    "town": "Niagara-on-the-Lake",
+    "region": "Niagara Region",
+    "season": "All seasons",
+    "theme": "niagara",
+    "description": "Take the scenic route through vineyard country, wander historic streets, and make time for a little theatre.",
+    "topics": ["Wine country", "Arts & culture", "Weekend escape"],
+    "businesses": [
+      {
+        "name": "Shaw Festival",
+        "description": "Theatre, stories, and a reason to stay for one more night.",
+        "url": "https://www.shawfest.com/"
+      },
+      {
+        "name": "Peller Estates Winery",
+        "description": "A winery and dining destination in Niagara wine country.",
+        "url": "https://www.peller.com/"
+      },
+      {
+        "name": "Niagara Parks",
+        "description": "Gardens, attractions, and experiences along the Niagara River.",
+        "url": "https://www.niagaraparks.com/"
+      }
+    ]
+  },
+  {
+    "id": "stratford",
+    "title": "A weekend with a little drama",
+    "town": "Stratford",
+    "region": "Southwestern Ontario",
+    "season": "Spring to fall",
+    "theme": "stratford",
+    "description": "A riverside town made for long lunches, leafy walks, and world-class theatre just around the corner.",
+    "topics": ["Theatre", "Food & drink", "Small town"],
+    "businesses": [
+      {
+        "name": "Stratford Festival",
+        "description": "Explore the season, plan a visit, and find your next show.",
+        "url": "https://www.stratfordfestival.ca/"
+      },
+      {
+        "name": "Visit Stratford",
+        "description": "Local inspiration for places to eat, stay, and explore.",
+        "url": "https://visitstratford.ca/"
+      }
+    ]
+  },
+  {
+    "id": "kingston",
+    "title": "Limestone streets & lake air",
+    "town": "Kingston",
+    "region": "Eastern Ontario",
+    "season": "All seasons",
+    "theme": "kingston",
+    "description": "Discover a historic waterfront, lively neighbourhoods, and easy ways to get out on the water.",
+    "topics": ["History", "Waterfront", "Food & drink"],
+    "businesses": [
+      {
+        "name": "Fort Henry",
+        "description": "Step into Kingston's 19th-century military history.",
+        "url": "https://www.forthenry.com/"
+      },
+      {
+        "name": "Kingston 1000 Islands Cruises",
+        "description": "See the waterfront and islands from the St. Lawrence River.",
+        "url": "https://www.1000islandscruises.ca/"
+      }
+    ]
+  },
+  {
+    "id": "ottawa",
+    "title": "The capital, at your own pace",
+    "town": "Ottawa",
+    "region": "Eastern Ontario",
+    "season": "All seasons",
+    "theme": "ottawa",
+    "description": "Pair landmark museums and river paths with neighbourhood cafés and a stroll through the market.",
+    "topics": ["Museums", "City break", "Food & drink"],
+    "businesses": [
+      {
+        "name": "National Gallery of Canada",
+        "description": "Discover Canadian and international art in the capital.",
+        "url": "https://www.gallery.ca/"
+      },
+      {
+        "name": "Ottawa Tourism",
+        "description": "Plan a visit with local events, neighbourhoods, and trip ideas.",
+        "url": "https://ottawatourism.ca/"
+      }
+    ]
+  }
+]
